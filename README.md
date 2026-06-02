@@ -29,4 +29,4 @@ Este proyecto es una aplicación de consola para registrar y buscar estudiantes 
 ## Nota
 El programa usa una base de datos local y funciona desde la terminal.
 
-Hecho por Gaby García & Noa
+Hecho por Gaby García & Noa Ramirez
